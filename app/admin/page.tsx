@@ -583,7 +583,7 @@ export default function AdminPage() {
 
       <footer style={{ marginTop: 40, textAlign: 'center', opacity: 0.6 }}>
         <div className="brand-mark" style={{ width: 32, height: 32, fontSize: 16, margin: '0 auto 8px' }}>S</div>
-        SafeRide EDU AI 2026
+        SafeRide 2026
       </footer>
     </div>
   );

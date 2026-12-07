@@ -346,12 +346,12 @@ export default function HomePage() {
 
       {/* Header Điều Hướng Gamified */}
       <header className="site-header">
-        <Link className="brand" href="/" aria-label="Trang chủ SafeRide EDU AI">
+        <Link className="brand" href="/" aria-label="Trang chủ SafeRide">
           <div className="brand-mark">
             S<span>↗</span>
           </div>
           <span>
-            SafeRide <b>EDU AI</b>
+            SafeRide
             <small>HỌC TỪ ĐƯỜNG PHỐ · VỮNG TAY LÁI ĐẾN TRƯỜNG</small>
           </span>
         </Link>
@@ -1250,7 +1250,7 @@ export default function HomePage() {
       )}
 
       <footer>
-        <span>SafeRide EDU AI 2026 <b>·</b> Học từ đường phố, vững tay lái đến trường</span>
+        <span>SafeRide 2026 <b>·</b> Học từ đường phố, vững tay lái đến trường</span>
         <span>Sáng kiến Giáo dục An toàn Giao thông Học đường Việt Nam</span>
       </footer>
     </div>
